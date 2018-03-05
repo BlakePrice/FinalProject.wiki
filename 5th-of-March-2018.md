@@ -1,4 +1,4 @@
-Sample of meeting report 
+Sample of meeting
 Meeting Minutes
 The team held a meeting for 1 hour
 1.	Team discussed ideas for the project
