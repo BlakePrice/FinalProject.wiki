@@ -99,16 +99,16 @@ Hours per Week: <20 Hours per Week (choose a number between 20-40)>
 * Iteration 2:
 
 ** Week 3:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
+<User Mainline Tree (7)>
+<User Selective Building (8)>
 ...
-<User Story Name (User Story Number)>
+<User Active/Inactive Branches (9)>
 
 ** Week 4:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
+<User One Project (10)>
+<User Adding Multiple (11)>
 ...
-<User Story Name (User Story Number)>
+<User Build test cases for branches (12)>
 
 ...
 * Iteration N (if needed):
