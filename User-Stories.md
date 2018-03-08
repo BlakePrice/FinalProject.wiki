@@ -40,28 +40,28 @@ Units (Story Points): 3
 Keeps a list of all branch builds that failed.
 
 7:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Mainline Tree.
+Priority: 1
+Units (Story Points): 3
+All branches are added to a tree like structure of the mainline. Newer branches are connected to their direct predecessors.
 
 8:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Selective building.
+Priority: 2
+Units (Story Points): 2
+A group of branches selected by the user can be built together.
 
 9:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Active/Inactive branches.
+Priority: 1
+Units (Story Points): 3
+Branches can be made inactive or active.
 
 10:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: One project
+Priority: 2
+Units (Story Points): 2
+New branches do not get created as projects.
 
 11:
 Title: <UserStory Name>
