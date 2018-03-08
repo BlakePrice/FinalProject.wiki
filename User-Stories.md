@@ -64,16 +64,16 @@ Units (Story Points): 2
 New branches do not get created as projects.
 
 11:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Adding multiple branches.
+Priority: 2
+Units (Story Points): 2
+Multiple branches can be added to the project at once.
 
 12:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Build test cases for branches.
+Priority: 3
+Units (Story Points): 1
+Generate test cases for branches.
 
 
 Iterations
