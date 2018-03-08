@@ -4,41 +4,40 @@ For example, all priority 1 stories need to be ranked top.
 The order does not matter within the same priority.)
 ===============================
 1: 
-Title: Organized branches
+Title: Creating new branches
 Priority: 1
 Units (Story Points): 3
-As the user adds branches to a project, the branches are organized in a tree, in which
-each new node (branch) points to the previous node (branch).
+The user can create new branches for the project.
 
 2:
-Title: Branches are not new projects
-Priority: 1
-Units (Story Points): 2
-Branches should not be separate from the main line.
+Title: Duplicate branches
+Priority: 3
+Units (Story Points): 1
+Branches can be duplicated and edited so that updated versions of a code can exist when only minor changes are made.
 
 3:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Automatically build new branches
+Priority: 3
+Units (Story Points): 1
+When a new branch is created, it is built automatically.
 
 4:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Build all branches.
+Priority: 2
+Units (Story Points): 2
+All branches can be built so that the efficiency or different branches can be compared.
 
 5:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Successful builds.
+Priority: 1
+Units (Story Points): 3
+Keeps a list of all branch builds that succeeded.
 
 6:
-Title: <UserStory Name> 
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Failed builds. 
+Priority: 1
+Units (Story Points): 3
+Keeps a list of all branch builds that failed.
 
 7:
 Title: <UserStory Name>
