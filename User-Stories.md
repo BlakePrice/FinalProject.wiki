@@ -79,8 +79,8 @@ Generate test cases for branches.
 Iterations
 ==========
 
-Hours per Unit: <Hours per Unit>
-Hours per Week: <Hours per Week (choose a number between 20-40)>
+Hours per Unit: <0.5 Hours per Unit>
+Hours per Week: <20 Hours per Week (choose a number between 20-40)>
 
 * Iteration 1:
 
