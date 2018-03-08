@@ -85,16 +85,16 @@ Hours per Week: <Hours per Week (choose a number between 20-40)>
 * Iteration 1:
 
 ** Week 1:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
+<User Creating New Branches (1)>
+<User Duplicate Branches (2)>
 ...
-<User Story Name (User Story Number)>
+<User Automatically Build New Branches (3)>
 
 ** Week 2:
-<User Story Name (User Story Number)>
-<User Story Name (User Story Number)>
+<User Build All Branches (4)>
+<User Successful Builds (5)>
 ...
-<User Story Name (User Story Number)>
+<User Failed Builds (6)>
 
 * Iteration 2:
 
