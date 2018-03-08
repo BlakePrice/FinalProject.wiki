@@ -11,10 +11,10 @@ As the user adds branches to a project, the branches are organized in a tree, in
 each new node (branch) points to the previous node (branch).
 
 2:
-Title: <UserStory Name>
-Priority: <Number>
-Units (Story Points): <Number>
-<UserStory Text>
+Title: Branches are not new projects
+Priority: 1
+Units (Story Points): 2
+Branches should not be separate from the main line.
 
 3:
 Title: <UserStory Name>
