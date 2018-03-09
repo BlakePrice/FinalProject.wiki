@@ -104,7 +104,7 @@ One Project (10)
 Adding Multiple (11)
 Build Test Cases For Branch (12)
 
-* Iteration N (if needed):
+
 
 Breaking the Most Complex User Story into at Least 3 Tasks
 ==========================================================
