@@ -21,6 +21,7 @@ Direction
 ●	Once approved, project proposal will be returned on February 5th, and Phase 1: Requirements Analysis and Specification will begin
 ●	Team will schedule a 2nd meeting to discuss design specifications
  
+
 5/05/18
 
 Meeting Minutes
