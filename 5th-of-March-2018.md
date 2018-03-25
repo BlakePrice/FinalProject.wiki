@@ -1,4 +1,4 @@
-Sample of meeting
+First meeting
 Meeting Minutes
 The team held a meeting for 1 hour
 * Team discussed ideas for the project
