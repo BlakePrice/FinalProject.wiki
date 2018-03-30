@@ -2,7 +2,9 @@
 
 Meeting Minutes
 The team held a meeting for 1+ hour
+
 ●	Team connected the GitHub to Jenkins.
+
 ●	Team created a simple program to test connection.
 
 Attributions
