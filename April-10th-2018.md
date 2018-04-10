@@ -7,3 +7,6 @@ Direction
 
 * The script/code will allow the user to manual choose the branch they prefer in the box
 * We split up different tasks for each group member to help with the plugin. 
+* We have found the general foundation of our plugin and how we want it to work
+
+
