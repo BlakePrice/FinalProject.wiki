@@ -6,4 +6,4 @@ Meeting Team held for 1+ hours
 Direction
 
 * The script/code will allow the user to manual choose the branch they prefer in the box
-* 
+* We split up different tasks for each group member to help with the plugin. 
