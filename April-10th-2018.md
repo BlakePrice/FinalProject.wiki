@@ -9,4 +9,5 @@ Direction
 * We split up different tasks for each group member to help with the plugin. 
 * We have found the general foundation of our plugin and how we want it to work
 
-
+Attributions
+* 
