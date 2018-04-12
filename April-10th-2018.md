@@ -12,4 +12,4 @@ Direction
 Attributions
 * Blake worked on the code for Branches Plugin
 * Ryan and Rashad looked up how to output all branch names and how to make textbox
-* Goz helped design come of the code with Ryan
+* Goz helped design some of the code with Blake. 
