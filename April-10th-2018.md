@@ -10,4 +10,6 @@ Direction
 * We have found the general foundation of our plugin and how we want it to work
 
 Attributions
-* 
+* Blake worked on the code for Branches Plugin
+* Ryan and Rashad looked up how to output all branch names and how to make textbox
+* Goz helped design come of the code with Ryan
